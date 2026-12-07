@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-ansh-experience.onrender.com/sitemap.xml

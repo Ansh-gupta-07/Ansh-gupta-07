@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" fill="none">
+  <rect width="640" height="560" fill="#0E1116"/>
+  <g stroke="#222833" stroke-width="1">
+    <line x1="80" y1="80" x2="560" y2="80"/>
+    <line x1="80" y1="280" x2="560" y2="280"/>
+    <line x1="80" y1="480" x2="560" y2="480"/>
+    <line x1="120" y1="60" x2="120" y2="500"/>
+    <line x1="320" y1="60" x2="320" y2="500"/>
+    <line x1="520" y1="60" x2="520" y2="500"/>
+  </g>
+  <g stroke="#E6EDF3" stroke-width="1.25" stroke-linejoin="round" opacity="0.68">
+    <polygon points="320,126 446,198 446,362 320,434 194,362 194,198"/>
+    <polygon points="320,126 392,248 248,248"/>
+    <polygon points="320,434 392,312 248,312"/>
+    <polygon points="194,198 248,248 248,312 194,362"/>
+    <polygon points="446,198 392,248 392,312 446,362"/>
+    <line x1="248" y1="248" x2="392" y2="312"/>
+    <line x1="392" y1="248" x2="248" y2="312"/>
+  </g>
+  <ellipse cx="320" cy="280" rx="184" ry="62" transform="rotate(-18 320 280)" stroke="#E36243" stroke-width="1.25" stroke-dasharray="4 6"/>
+  <circle cx="320" cy="126" r="4" fill="#E36243"/>
+  <circle cx="446" cy="198" r="3" fill="#E6EDF3"/>
+  <circle cx="194" cy="362" r="3" fill="#E6EDF3"/>
+  <circle cx="392" cy="248" r="3.5" fill="#E36243"/>
+  <g fill="#7A8390" opacity="0.55">
+    <circle cx="152" cy="144" r="1.5"/>
+    <circle cx="486" cy="138" r="1.5"/>
+    <circle cx="144" cy="414" r="1.5"/>
+    <circle cx="496" cy="422" r="1.5"/>
+    <circle cx="272" cy="96" r="1.5"/>
+    <circle cx="368" cy="466" r="1.5"/>
+    <circle cx="542" cy="246" r="1.5"/>
+    <circle cx="98" cy="312" r="1.5"/>
+  </g>
+</svg>

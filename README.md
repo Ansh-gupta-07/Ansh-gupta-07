@@ -5,7 +5,17 @@
 </picture>
 
 <p align="left">
-  I'm a B.Tech CSE student (2023–2027) at Uttaranchal University, Dehradun, seeking <strong>Frontend</strong> and <strong>Full-Stack Developer</strong> roles. I build React web applications, Python REST APIs with Django and FastAPI, and security-focused systems in Linux and C++20.
+  I'm a B.Tech CSE student (2023–2027) at Uttaranchal University, Dehradun, seeking <strong>Frontend</strong> and <strong>Full-Stack Developer</strong> roles. I build React web applications, Python REST APIs with Django and FastAPI, and security-focused systems in Linux and C++20. Full interactive portfolio: <a href="https://the-ansh-experience.onrender.com/">the-ansh-experience.onrender.com</a>.
+</p>
+
+<p align="left">
+  <a href="https://the-ansh-experience.onrender.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-preview-dark.gif">
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-preview-light.gif">
+      <img alt="Looping 6-second preview of the interactive 3D portfolio hero — click to open live site" src="assets/hero-preview-light.gif" width="100%">
+    </picture>
+  </a>
 </p>
 
 ## Selected work
@@ -62,7 +72,7 @@
   <tbody>
     <tr>
       <td align="left" valign="top"><strong>Frontend</strong></td>
-      <td align="left" valign="top">React, TypeScript, JavaScript, HTML, CSS</td>
+      <td align="left" valign="top">React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS</td>
     </tr>
     <tr>
       <td align="left" valign="top"><strong>Backend</strong></td>

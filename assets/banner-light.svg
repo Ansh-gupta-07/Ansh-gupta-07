@@ -1,24 +1,149 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="156" viewBox="0 0 680 156" fill="none">
+  <style>
+    @keyframes fadeSlideUp {
+      0% {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    @keyframes drawBar {
+      0% {
+        transform: scaleX(0);
+        opacity: 0;
+      }
+      100% {
+        transform: scaleX(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes drawLine {
+      0% {
+        stroke-dashoffset: var(--len, 160);
+        opacity: 0.25;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+    }
+
+    @keyframes ambientFloat {
+      0% {
+        transform: translateY(0px);
+        opacity: 0.82;
+      }
+      100% {
+        transform: translateY(-2.5px);
+        opacity: 1;
+      }
+    }
+
+    .accent-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: drawBar 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+    }
+
+    .eyebrow {
+      animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+    }
+
+    .title {
+      animation: fadeSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both;
+    }
+
+    .subtitle {
+      animation: fadeSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both;
+    }
+
+    .horizon-draw {
+      --len: 420;
+      stroke-dasharray: 420;
+      animation: drawLine 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+    }
+
+    .rule-draw {
+      --len: 120;
+      stroke-dasharray: 120;
+      animation: drawLine 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+    }
+
+    .grid-fade {
+      animation: fadeIn 0.8s ease-out 0.35s both;
+    }
+
+    .wire-draw {
+      --len: 260;
+      stroke-dasharray: 260;
+      animation: drawLine 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+    }
+
+    .accent-block {
+      animation: fadeIn 0.65s ease-out 0.9s both;
+    }
+
+    .ambient-node {
+      animation:
+        fadeIn 0.65s ease-out 1.05s both,
+        ambientFloat 7s ease-in-out 1.7s infinite alternate;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .accent-bar,
+      .eyebrow,
+      .title,
+      .subtitle,
+      .horizon-draw,
+      .rule-draw,
+      .grid-fade,
+      .wire-draw,
+      .accent-block,
+      .ambient-node {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dasharray: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+
   <rect x="0.5" y="0.5" width="679" height="155" rx="6" fill="#FAF9F6" stroke="#E3E1D8"/>
 
-  <rect x="32" y="34" width="20" height="3" fill="#C2410C"/>
-  <text x="61" y="39" fill="#75736B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.3">ANSH-GUPTA-07</text>
+  <rect class="accent-bar" x="32" y="34" width="20" height="3" fill="#C2410C"/>
+  <text class="eyebrow" x="61" y="39" fill="#75736B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.3">ANSH-GUPTA-07</text>
 
-  <text x="30" y="88" fill="#161615" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.7">Ansh Gupta</text>
-  <text x="32" y="120" fill="#54534E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" letter-spacing="-0.15">Frontend &amp; Full-Stack Developer</text>
+  <text class="title" x="30" y="88" fill="#161615" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.7">Ansh Gupta</text>
+  <text class="subtitle" x="32" y="120" fill="#54534E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" letter-spacing="-0.15">Frontend &amp; Full-Stack Developer</text>
+  <line class="horizon-draw" x1="32" y1="137" x2="452" y2="137" stroke="#E2E0D7" stroke-width="1"/>
 
-  <line x1="488" y1="22" x2="488" y2="134" stroke="#E2E0D7" stroke-width="1"/>
+  <line class="rule-draw" x1="488" y1="22" x2="488" y2="134" stroke="#E2E0D7" stroke-width="1"/>
 
-  <rect x="520" y="30" width="128" height="96" stroke="#D5D2C8" stroke-width="1"/>
-  <rect x="520" y="94" width="64" height="32" fill="#EBE8DF"/>
-  <line x1="552" y1="30" x2="552" y2="126" stroke="#E5E3DA" stroke-width="1"/>
-  <line x1="584" y1="30" x2="584" y2="126" stroke="#E5E3DA" stroke-width="1"/>
-  <line x1="616" y1="30" x2="616" y2="126" stroke="#E5E3DA" stroke-width="1"/>
-  <line x1="520" y1="62" x2="648" y2="62" stroke="#E5E3DA" stroke-width="1"/>
-  <line x1="520" y1="94" x2="648" y2="94" stroke="#E5E3DA" stroke-width="1"/>
+  <g class="grid-fade">
+    <rect x="520" y="30" width="128" height="96" stroke="#D5D2C8" stroke-width="1"/>
+    <rect x="520" y="94" width="64" height="32" fill="#EBE8DF"/>
+    <line x1="552" y1="30" x2="552" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+    <line x1="584" y1="30" x2="584" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+    <line x1="616" y1="30" x2="616" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+    <line x1="520" y1="62" x2="648" y2="62" stroke="#E5E3DA" stroke-width="1"/>
+    <line x1="520" y1="94" x2="648" y2="94" stroke="#E5E3DA" stroke-width="1"/>
+  </g>
 
-  <rect x="552.75" y="30.75" width="62.5" height="62.5" stroke="#161615" stroke-width="1.5"/>
-  <rect x="616" y="30" width="32" height="32" fill="#C2410C"/>
-  <circle cx="600" cy="110" r="10" stroke="#161615" stroke-width="1.5"/>
-  <circle cx="536" cy="46" r="2.5" fill="#161615"/>
+  <rect class="wire-draw" x="552.75" y="30.75" width="62.5" height="62.5" stroke="#161615" stroke-width="1.5"/>
+  <rect class="accent-block" x="616" y="30" width="32" height="32" fill="#C2410C"/>
+  <g class="ambient-node">
+    <circle cx="600" cy="110" r="10" stroke="#161615" stroke-width="1.5"/>
+    <circle cx="536" cy="46" r="2.5" fill="#161615"/>
+  </g>
 </svg>
