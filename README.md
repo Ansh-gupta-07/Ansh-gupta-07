@@ -1,78 +1,89 @@
-<!-- Place at: Ansh-gupta-07/Ansh-gupta-07/README.md -->
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/profile-banner.svg">
-  <img alt="Ansh Gupta: full-stack, backend and systems engineering" src=".github/profile-banner.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Ansh Gupta — Frontend and Full-Stack Developer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<p>
-  <a href="https://the-ansh-experience.onrender.com/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://linkedin.com/in/ansh-gupta-406381294"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anshgupta3117%40gmail.com"><img alt="Email — Say hello" src="https://img.shields.io/badge/Email-Say_hello-40566D?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
-  <img alt="Open to internships and full-time roles" src="https://img.shields.io/badge/Open_to-Internships_%26_Full--time-168A78?style=flat-square">
+<p align="left">
+  I'm a B.Tech CSE student (2023–2027) at Uttaranchal University, Dehradun, seeking <strong>Frontend</strong> and <strong>Full-Stack Developer</strong> roles. I build React web applications, Python REST APIs with Django and FastAPI, and security-focused systems in Linux and C++20.
 </p>
-
-## Build useful things. Make them dependable.
-
-Third-year B.Tech CS student at Uttaranchal University, Dehradun (2023–2027). I work across the stack: **React** frontends, **Java/Spring Boot** and **Python/FastAPI** backends, and **systems-level** work in C++ and Linux. I care about clear products with secure foundations.
-
-**Looking for:** Full-Stack / Backend (SDE) / Systems & R&D roles. Internships and full-time both welcome.
 
 ## Selected work
 
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| **[DevSync ↗](https://devsync-connect.pages.dev/)** | Collaboration platform that helps people find teammates and turn project ideas into working products. | React · FastAPI · PostgreSQL · JWT/OAuth | In progress |
-| **HOPE OS / Trust Exam Shield**<br>[kiosk](https://github.com/Ansh-gupta-07/examos) · [dashboard](https://github.com/Ansh-gupta-07/trust-exam-shield) | Offline, kiosk-mode exam environment with dual-layer encryption. Built for the Zuup Far Away Hackathon 2026. | Arch Linux · Shell · TypeScript · AES-256-GCM | Hackathon build |
-| **[tradeAlgo ↗](https://github.com/Ansh-gupta-07/tradeAlgo)** | Multi-exchange algorithmic trading engine across Indian markets, US equities and crypto. | C++20 · Python/FastAPI | In progress |
-| **University LMS backend** | Modular Spring Boot backend for a university learning platform, structured with domain-driven design. | Java · Spring Boot | Private / in progress |
-| **[CureBay ↗](https://github.com/Ansh-gupta-07/CureBay)** | Healthcare web app. | JavaScript | Completed |
+<table>
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Overview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left" valign="top">
+        <strong>DevSync</strong><br>
+        <a href="https://devsync-connect.pages.dev/">Live app</a> &middot;
+        <a href="https://github.com/Ansh-gupta-07/Devsync_Connect">Source</a>
+      </td>
+      <td align="left" valign="top">
+        Team-matching platform for developers to form project teams and apply to open roles.<br>
+        I built the React frontend and Django REST API with JWT/OAuth ERP authentication for <strong>150+ users</strong>.<br>
+        <strong>Stack:</strong> React, Django REST, PostgreSQL, JWT, OAuth
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top">
+        <strong>HOPE OS / Trust Exam Shield</strong><br>
+        <a href="https://github.com/Ansh-gupta-07/examos">Kiosk OS</a> &middot;
+        <a href="https://github.com/Ansh-gupta-07/trust-exam-shield">Frontend</a>
+      </td>
+      <td align="left" valign="top">
+        Offline, kiosk-mode exam environment that boots straight into a locked testing screen with no desktop or shell access.<br>
+        I co-built the Arch Linux kiosk runtime and React/TypeScript interface with AES-256-GCM encryption (<strong>150 MB RAM, 3 processes</strong>).<br>
+        <strong>Stack:</strong> Arch Linux, React, TypeScript, Shell, AES-256-GCM
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top">
+        <strong>tradeAlgo</strong><br>
+        <em>Private repository</em>
+      </td>
+      <td align="left" valign="top">
+        Multi-exchange algorithmic trading engine covering Indian markets, US equities, and crypto.<br>
+        I'm building the C++20 execution engine and Python/FastAPI service layer.<br>
+        <strong>Stack:</strong> C++20, Python, FastAPI
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-**Also:** Selected for **Smart India Hackathon 2024** (automated bus scheduling concept for Delhi Transport Corporation). Competed at **SSCBS Hackathon 2026** and **JIC 2026** (180 Degrees Consulting). Senior Executive Member, Literary Committee, Uttaranchal University.
+## Stack
 
-## Toolkit
+<table>
+  <tbody>
+    <tr>
+      <td align="left" valign="top"><strong>Frontend</strong></td>
+      <td align="left" valign="top">React, TypeScript, JavaScript, HTML, CSS</td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>Backend</strong></td>
+      <td align="left" valign="top">Django REST, FastAPI, Python, Java, Spring Boot</td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>Data &amp; security</strong></td>
+      <td align="left" valign="top">PostgreSQL, MongoDB, MySQL, JWT, OAuth, AES-256-GCM</td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>Systems &amp; cloud</strong></td>
+      <td align="left" valign="top">C++20, Linux, Arch Linux, Shell, AWS, Cloudflare, Git</td>
+    </tr>
+  </tbody>
+</table>
 
-**Frontend** &nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<hr>
 
-**Backend** &nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white)
-
-**Systems** &nbsp;
-![C++](https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-**Data & security** &nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_/_OAuth-263640?style=flat-square)
-![AES-GCM](https://img.shields.io/badge/AES--256--GCM-263640?style=flat-square)
-![ChaCha20](https://img.shields.io/badge/ChaCha20--Poly1305-263640?style=flat-square)
-
-**Cloud & tools** &nbsp;
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg">
-  <img alt="3D contribution calendar" src="profile-3d-contrib/profile-night-rainbow.svg">
-</picture>
-
-<sub>Thanks for stopping by. <a href="https://linkedin.com/in/ansh-gupta-406381294">Let's connect.</a></sub>
+<p align="left">
+  <strong>Contact</strong> &middot;
+  <a href="https://the-ansh-experience.onrender.com/">Portfolio</a> &middot;
+  <a href="https://linkedin.com/in/ansh-gupta-406381294">LinkedIn</a> &middot;
+  <a href="mailto:anshgupta3117@gmail.com">anshgupta3117@gmail.com</a>
+</p>

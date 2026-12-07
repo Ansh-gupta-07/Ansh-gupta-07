@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="156" viewBox="0 0 680 156" fill="none">
+  <rect x="0.5" y="0.5" width="679" height="155" rx="6" fill="#FAF9F6" stroke="#E3E1D8"/>
+
+  <rect x="32" y="34" width="20" height="3" fill="#C2410C"/>
+  <text x="61" y="39" fill="#75736B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.3">ANSH-GUPTA-07</text>
+
+  <text x="30" y="88" fill="#161615" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.7">Ansh Gupta</text>
+  <text x="32" y="120" fill="#54534E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="400" letter-spacing="-0.15">Frontend &amp; Full-Stack Developer</text>
+
+  <line x1="488" y1="22" x2="488" y2="134" stroke="#E2E0D7" stroke-width="1"/>
+
+  <rect x="520" y="30" width="128" height="96" stroke="#D5D2C8" stroke-width="1"/>
+  <rect x="520" y="94" width="64" height="32" fill="#EBE8DF"/>
+  <line x1="552" y1="30" x2="552" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+  <line x1="584" y1="30" x2="584" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+  <line x1="616" y1="30" x2="616" y2="126" stroke="#E5E3DA" stroke-width="1"/>
+  <line x1="520" y1="62" x2="648" y2="62" stroke="#E5E3DA" stroke-width="1"/>
+  <line x1="520" y1="94" x2="648" y2="94" stroke="#E5E3DA" stroke-width="1"/>
+
+  <rect x="552.75" y="30.75" width="62.5" height="62.5" stroke="#161615" stroke-width="1.5"/>
+  <rect x="616" y="30" width="32" height="32" fill="#C2410C"/>
+  <circle cx="600" cy="110" r="10" stroke="#161615" stroke-width="1.5"/>
+  <circle cx="536" cy="46" r="2.5" fill="#161615"/>
+</svg>
