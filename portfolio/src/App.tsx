@@ -54,9 +54,9 @@ export default function App() {
       const heroItems = gsap.utils.toArray<HTMLElement>('[data-hero-reveal]');
       if (heroItems.length > 0) {
         gsap.from(heroItems, {
-          yPercent: 100,
-          duration: 0.72,
-          stagger: 0.08,
+          yPercent: 105,
+          duration: 0.85,
+          stagger: 0.1,
           ease: 'power3.out',
           clearProps: 'transform',
         });

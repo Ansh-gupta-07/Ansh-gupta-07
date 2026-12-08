@@ -66,15 +66,15 @@ async function captureThemeLoop(browser, url, theme, outGifPath) {
   await page.waitForSelector('canvas', { timeout: 10000 });
   await page.waitForTimeout(950);
 
-  const fps = 12;
+  const fps = 10;
   const durationSeconds = 6;
   const totalFrames = fps * durationSeconds;
   const intervalMs = Math.round(1000 / fps);
 
   for (let i = 0; i < totalFrames; i += 1) {
     const t = (i / totalFrames) * Math.PI * 2;
-    const px = 640 + Math.cos(t) * 160;
-    const py = 300 + Math.sin(t) * 90;
+    const px = 680 + Math.cos(t) * 240;
+    const py = 310 + Math.sin(t) * 140;
     await page.mouse.move(px, py);
     await page.screenshot({
       path: path.join(frameDir, `frame_${String(i).padStart(4, '0')}.png`),
@@ -101,7 +101,7 @@ async function captureThemeLoop(browser, url, theme, outGifPath) {
     );
   } else {
     const pyScript = path.join(__dirname, 'frames_to_gif.py');
-    const res = spawnSync('python3', [pyScript, frameDir, outGifPath, String(fps), '760'], {
+    const res = spawnSync('python3', [pyScript, frameDir, outGifPath, String(fps), '680'], {
       stdio: 'inherit',
     });
     if (res.status !== 0) {
