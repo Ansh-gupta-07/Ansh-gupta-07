@@ -3,6 +3,24 @@ import type { Theme } from '../types/portfolio';
 
 function getInitialTheme(): Theme {
   if (typeof window === 'undefined') return 'light';
+
+  try {
+    const param = new URLSearchParams(window.location.search).get('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const stored = window.localStorage.getItem('theme');
+    const current: Theme =
+      stored === 'light' || stored === 'dark' ? stored : prefersDark ? 'dark' : 'light';
+
+    if (param === 'light' || param === 'dark') {
+      return param;
+    }
+    if (param === 'toggle') {
+      return current === 'dark' ? 'light' : 'dark';
+    }
+  } catch {
+    // Ignore URL/storage parsing errors.
+  }
+
   const attr = document.documentElement.getAttribute('data-theme');
   if (attr === 'light' || attr === 'dark') return attr;
   const stored = window.localStorage.getItem('theme');

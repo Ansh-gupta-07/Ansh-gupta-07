@@ -101,6 +101,15 @@ export default function App() {
       ScrollTrigger.refresh();
     });
 
+    if (window.location.hash) {
+      const target = document.querySelector(window.location.hash);
+      if (target) {
+        window.requestAnimationFrame(() => {
+          lenis.scrollTo(target as HTMLElement, { offset: -64, immediate: true });
+        });
+      }
+    }
+
     return () => {
       document.removeEventListener('click', onAnchorClick);
       ctx.revert();

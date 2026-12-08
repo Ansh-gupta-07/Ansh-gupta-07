@@ -61,7 +61,7 @@ async function captureThemeLoop(browser, url, theme, outGifPath) {
 
   const page = await context.newPage();
   await page.goto(url, { waitUntil: 'networkidle' });
-  await page.addStyleTag({ content: '.custom-cursor-dot { display: none !important; }' });
+  await page.addStyleTag({ content: '.custom-cursor-dot { display: none !important; } header { display: none !important; }' });
   await page.evaluate(() => document.fonts.ready);
   await page.waitForSelector('canvas', { timeout: 10000 });
   await page.waitForTimeout(950);
@@ -74,11 +74,11 @@ async function captureThemeLoop(browser, url, theme, outGifPath) {
   for (let i = 0; i < totalFrames; i += 1) {
     const t = (i / totalFrames) * Math.PI * 2;
     const px = 640 + Math.cos(t) * 160;
-    const py = 300 + Math.sin(t) * 90;
+    const py = 270 + Math.sin(t) * 90;
     await page.mouse.move(px, py);
     await page.screenshot({
       path: path.join(frameDir, `frame_${String(i).padStart(4, '0')}.png`),
-      clip: { x: 0, y: 0, width: 1080, height: 590 },
+      clip: { x: 0, y: 0, width: 1080, height: 520 },
     });
     await page.waitForTimeout(intervalMs);
   }
