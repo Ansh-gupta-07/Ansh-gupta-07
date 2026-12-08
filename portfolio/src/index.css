@@ -1,32 +1,34 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #FAF9F6;
-  --surface: #F2F0E9;
-  --surface-elevated: #FFFFFF;
-  --border: #E2DFD6;
-  --border-strong: #C9C5B9;
-  --ink: #161615;
-  --ink-secondary: #52514B;
-  --ink-muted: #6C6A63;
-  --accent: #C2410C;
-  --accent-ink: #FFFFFF;
-  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --bg: #e8edf0;
+  --surface: #dde4e9;
+  --surface-elevated: #f2f5f7;
+  --border: #c9d4dc;
+  --border-strong: #9fb0be;
+  --ink: #13202b;
+  --ink-secondary: #324352;
+  --ink-muted: #4b5c6a;
+  --accent: #1f4fd8;
+  --accent-ink: #f8fafc;
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
+  --font-sans: 'Newsreader Variable', 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light;
 }
 
 [data-theme="dark"] {
-  --bg: #0E1116;
-  --surface: #151A22;
-  --surface-elevated: #1A202A;
-  --border: #252C37;
-  --border-strong: #374151;
-  --ink: #F0F2F5;
-  --ink-secondary: #A4ADB9;
-  --ink-muted: #828C99;
-  --accent: #E36243;
-  --accent-ink: #0E1116;
+  --bg: #0d1821;
+  --surface: #13222e;
+  --surface-elevated: #172937;
+  --border: #203546;
+  --border-strong: #324c63;
+  --ink: #e3ebf1;
+  --ink-secondary: #b4c4d0;
+  --ink-muted: #93a6b5;
+  --accent: #7ba5ff;
+  --accent-ink: #0d1821;
+  color-scheme: dark;
 }
 
 @layer base {
@@ -44,6 +46,8 @@
     color: var(--ink);
     margin: 0;
     min-height: 100vh;
+    font-size: 1.0625rem;
+    line-height: 1.55;
     overflow-x: hidden;
     transition: background-color 220ms ease, color 220ms ease;
   }
@@ -68,6 +72,11 @@
   }
 }
 
+.hero-display {
+  font-family: var(--font-display);
+  font-variation-settings: "opsz" 96;
+}
+
 .link-underline {
   position: relative;
   display: inline-flex;
@@ -75,6 +84,7 @@
   gap: 0.35rem;
   color: var(--ink);
   text-decoration: none;
+  transition: color 180ms ease;
 }
 
 .link-underline::after {
@@ -83,20 +93,34 @@
   left: 0;
   bottom: -2px;
   width: 100%;
-  height: 1.5px;
+  height: 2px;
   background-color: var(--accent);
-  transform: scaleX(0);
+  transform: scaleX(1);
   transform-origin: left center;
-  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  opacity: 0.42;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+}
+
+.link-underline:hover,
+.link-underline:focus-visible {
+  color: var(--accent);
 }
 
 .link-underline:hover::after,
 .link-underline:focus-visible::after {
-  transform: scaleX(1);
+  opacity: 1;
 }
 
-.project-card:hover .project-title-link::after {
+.project-title-link::after {
+  transform: scaleX(0);
+  opacity: 1;
+}
+
+.project-card:hover .project-title-link::after,
+.project-title-link:hover::after,
+.project-title-link:focus-visible::after {
   transform: scaleX(1);
+  opacity: 1;
 }
 
 @media (pointer: fine) and (hover: hover) {

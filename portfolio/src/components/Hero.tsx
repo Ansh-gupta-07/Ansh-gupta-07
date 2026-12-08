@@ -1,4 +1,4 @@
-import { Component, Suspense, lazy, useState, type ReactNode } from 'react';
+import { Component, Suspense, lazy, useEffect, useRef, useState, type ReactNode } from 'react';
 import { PROFILE } from '../data/profile';
 import type { Theme } from '../types/portfolio';
 
@@ -34,72 +34,117 @@ class CanvasErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySta
 }
 
 export function Hero({ theme, canUse3D }: HeroProps) {
+  const sectionRef = useRef<HTMLElement>(null);
   const [sceneReady, setSceneReady] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
   const fallbackSrc = theme === 'dark' ? '/hero-fallback-dark.svg' : '/hero-fallback-light.svg';
 
-  const fallbackImage = (
-    <img
-      src={fallbackSrc}
-      alt="Abstract wireframe icosahedron and geometric particle grid"
-      width={640}
-      height={560}
-      decoding="async"
-      className="h-full w-full object-contain"
-    />
-  );
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        setIsVisible(Boolean(entries[0]?.isIntersecting));
+      },
+      { threshold: 0.05 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section
+      ref={sectionRef}
       id="top"
       aria-labelledby="hero-heading"
-      className="scroll-mt-20 border-b border-[var(--border)] py-14 sm:py-20 lg:py-24"
+      className="scroll-mt-20 relative overflow-hidden border-b border-[var(--border)] bg-[var(--bg)]"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-6 sm:px-8 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-7">
+      {/* Static contour fallback layer for mobile low-power, reduced motion, or no WebGL */}
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-0 transition-opacity duration-300 ${
+          canUse3D && sceneReady ? 'opacity-0' : 'opacity-100'
+        }`}
+      >
+        <img
+          src={fallbackSrc}
+          alt="Topographic contour survey lines in slate and cobalt"
+          width={1440}
+          height={820}
+          decoding="async"
+          className="h-full w-full object-cover"
+        />
+      </div>
+
+      {/* Lazy-loaded Three.js contour shader canvas */}
+      {canUse3D ? (
+        <div className="pointer-events-none absolute inset-0">
+          <CanvasErrorBoundary fallback={null}>
+            <Suspense fallback={null}>
+              <HeroScene theme={theme} active={isVisible} onReady={() => setSceneReady(true)} />
+            </Suspense>
+          </CanvasErrorBoundary>
+        </div>
+      ) : null}
+
+      {/* Editorial hero foreground */}
+      <div className="pointer-events-none relative z-10 mx-auto flex min-h-[78vh] max-w-6xl flex-col justify-between px-6 py-12 sm:px-8 sm:py-16 lg:py-20">
+        <div className="overflow-hidden pb-1">
+          <p
+            data-hero-reveal
+            className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.14em] text-[var(--ink-muted)]"
+          >
+            <span aria-hidden="true" className="inline-block h-[2px] w-5 bg-[var(--accent)]" />
+            <span>{PROFILE.heroEyebrow}</span>
+          </p>
+        </div>
+
+        <div className="mt-12 max-w-4xl sm:mt-16">
+          <h1
+            id="hero-heading"
+            className="hero-display m-0 text-[clamp(2.55rem,7.2vw,5.4rem)] font-bold leading-[0.98] tracking-[-0.035em] text-[var(--ink)]"
+          >
+            <span className="block overflow-hidden pb-[0.08em]">
+              <span data-hero-reveal className="block">
+                {PROFILE.heroLine1}
+              </span>
+            </span>
+            <span className="block overflow-hidden pb-[0.08em]">
+              <span data-hero-reveal className="block">
+                {PROFILE.heroLine2}
+              </span>
+            </span>
+          </h1>
+
           <div className="overflow-hidden pb-1">
             <p
               data-hero-reveal
-              className="mb-5 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.14em] text-[var(--ink-muted)]"
-            >
-              <span aria-hidden="true" className="inline-block h-[3px] w-5 bg-[var(--accent)]" />
-              <span>{PROFILE.heroEyebrow}</span>
-            </p>
-          </div>
-
-          <div className="overflow-hidden pb-2">
-            <h1
-              id="hero-heading"
-              data-hero-reveal
-              className="font-display text-4xl font-bold leading-[1.08] tracking-[-0.03em] text-[var(--ink)] sm:text-5xl lg:text-[3.35rem]"
-            >
-              {PROFILE.heroHeadline}
-            </h1>
-          </div>
-
-          <div className="overflow-hidden pb-1">
-            <p
-              data-hero-reveal
-              className="mt-6 max-w-xl text-base leading-relaxed text-[var(--ink-secondary)] sm:text-lg"
+              className="mt-7 max-w-[36rem] text-[1.0625rem] leading-[1.58] text-[var(--ink-secondary)] sm:text-[1.1875rem]"
             >
               {PROFILE.heroSubline}
             </p>
           </div>
 
-          <div className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-6">
-            <a
-              href="#work"
-              className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-5 py-2.5 text-sm font-medium text-[var(--bg)] transition-colors hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
-            >
+          <nav
+            aria-label="Hero links"
+            className="pointer-events-auto mt-8 flex flex-wrap items-center gap-x-7 gap-y-3 font-display text-base font-medium"
+          >
+            <a href="#work" className="link-underline">
               Selected work
             </a>
-            <a href="#contact" className="link-underline text-sm font-medium">
-              Contact
+            <a
+              href={PROFILE.devsyncUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="link-underline"
+            >
+              DevSync
             </a>
             <a
               href={PROFILE.githubUrl}
               target="_blank"
               rel="noreferrer"
-              className="link-underline text-sm text-[var(--ink-secondary)] hover:text-[var(--ink)]"
+              className="link-underline"
             >
               GitHub
             </a>
@@ -107,33 +152,14 @@ export function Hero({ theme, canUse3D }: HeroProps) {
               href={PROFILE.linkedinUrl}
               target="_blank"
               rel="noreferrer"
-              className="link-underline text-sm text-[var(--ink-secondary)] hover:text-[var(--ink)]"
+              className="link-underline"
             >
               LinkedIn
             </a>
-          </div>
-        </div>
-
-        <div className="lg:col-span-5">
-          <div className="relative aspect-[8/7] w-full overflow-hidden border border-[var(--border)] bg-[var(--surface)]">
-            <div
-              className={`absolute inset-0 transition-opacity duration-300 ${
-                canUse3D && sceneReady ? 'pointer-events-none opacity-0' : 'opacity-100'
-              }`}
-            >
-              {fallbackImage}
-            </div>
-
-            {canUse3D ? (
-              <CanvasErrorBoundary fallback={null}>
-                <Suspense fallback={null}>
-                  <div className="relative h-full w-full">
-                    <HeroScene theme={theme} onReady={() => setSceneReady(true)} />
-                  </div>
-                </Suspense>
-              </CanvasErrorBoundary>
-            ) : null}
-          </div>
+            <a href={`mailto:${PROFILE.email}`} className="link-underline">
+              Email
+            </a>
+          </nav>
         </div>
       </div>
     </section>
