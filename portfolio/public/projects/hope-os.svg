@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
-  <rect width="800" height="500" fill="#0d1821"/>
-  <g stroke="#203546" stroke-width="1">
+  <rect width="800" height="500" fill="#14181F"/>
+  <g stroke="#212834" stroke-width="1">
     <line x1="0" y1="125" x2="800" y2="125"/>
     <line x1="0" y1="250" x2="800" y2="250"/>
     <line x1="0" y1="375" x2="800" y2="375"/>
@@ -8,20 +8,22 @@
     <line x1="400" y1="0" x2="400" y2="500"/>
     <line x1="600" y1="0" x2="600" y2="500"/>
   </g>
-  <rect x="96" y="72" width="608" height="356" rx="4" fill="#13222e" stroke="#284156" stroke-width="1.25"/>
-  <text x="120" y="104" fill="#93a6b5" font-family="monospace" font-size="12" letter-spacing="1.2">LAYER 01 // ARCH LINUX KIOSK RUNTIME</text>
-  <rect x="120" y="124" width="560" height="278" rx="3" fill="#0d1821" stroke="#324c63" stroke-width="1.25"/>
-  <text x="144" y="154" fill="#b4c4d0" font-family="monospace" font-size="12" letter-spacing="1.2">LAYER 02 // ISOLATED DISPLAY SHELL (NO TTY / NO DESKTOP)</text>
-  <rect x="144" y="176" width="512" height="202" rx="3" fill="#162736" stroke="#7ba5ff" stroke-width="1.5"/>
-  <text x="168" y="208" fill="#7ba5ff" font-family="monospace" font-size="13" font-weight="600">AES-256-GCM ENCRYPTED EXAM CANVAS</text>
-  <rect x="168" y="228" width="224" height="126" rx="2" fill="#0d1821" stroke="#284156"/>
-  <rect x="186" y="250" width="120" height="8" fill="#e3ebf1"/>
-  <rect x="186" y="270" width="174" height="6" fill="#6f8799"/>
-  <rect x="186" y="286" width="154" height="6" fill="#6f8799"/>
-  <rect x="186" y="302" width="132" height="6" fill="#6f8799"/>
-  <rect x="408" y="228" width="224" height="126" rx="2" fill="#0d1821" stroke="#284156"/>
-  <text x="426" y="264" fill="#e3ebf1" font-family="monospace" font-size="24" font-weight="700">150 MB</text>
-  <text x="426" y="286" fill="#93a6b5" font-family="monospace" font-size="12">RAM footprint</text>
-  <text x="426" y="324" fill="#7ba5ff" font-family="monospace" font-size="16" font-weight="600">3 processes</text>
-  <text x="426" y="342" fill="#93a6b5" font-family="monospace" font-size="12">Air-gapped session</text>
+  <!-- Concentric isolation boundaries -->
+  <rect x="96" y="72" width="608" height="356" rx="4" fill="#181D26" stroke="#2D3645" stroke-width="1.25"/>
+  <text x="120" y="104" fill="#7A8390" font-family="monospace" font-size="12" letter-spacing="1.2">LAYER 01 // ARCH LINUX KIOSK RUNTIME</text>
+  <rect x="120" y="124" width="560" height="278" rx="3" fill="#14181F" stroke="#394456" stroke-width="1.25"/>
+  <text x="144" y="154" fill="#9EA7B3" font-family="monospace" font-size="12" letter-spacing="1.2">LAYER 02 // ISOLATED DISPLAY SHELL (NO TTY / NO DESKTOP)</text>
+  <rect x="144" y="176" width="512" height="202" rx="3" fill="#1B212B" stroke="#E36243" stroke-width="1.5"/>
+  <text x="168" y="208" fill="#E36243" font-family="monospace" font-size="13" font-weight="600">AES-256-GCM ENCRYPTED EXAM CANVAS</text>
+  <!-- Split exam view -->
+  <rect x="168" y="228" width="224" height="126" rx="2" fill="#14181F" stroke="#2F3847"/>
+  <rect x="186" y="250" width="120" height="8" fill="#F0F2F5"/>
+  <rect x="186" y="270" width="174" height="6" fill="#6E7887"/>
+  <rect x="186" y="286" width="154" height="6" fill="#6E7887"/>
+  <rect x="186" y="302" width="132" height="6" fill="#6E7887"/>
+  <rect x="408" y="228" width="224" height="126" rx="2" fill="#14181F" stroke="#2F3847"/>
+  <text x="426" y="264" fill="#F0F2F5" font-family="monospace" font-size="24" font-weight="700">150 MB</text>
+  <text x="426" y="286" fill="#7A8390" font-family="monospace" font-size="12">RAM footprint</text>
+  <text x="426" y="324" fill="#E36243" font-family="monospace" font-size="16" font-weight="600">3 processes</text>
+  <text x="426" y="342" fill="#7A8390" font-family="monospace" font-size="12">Air-gapped session</text>
 </svg>

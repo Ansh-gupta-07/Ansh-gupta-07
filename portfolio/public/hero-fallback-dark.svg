@@ -1,16 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" fill="none">
-  <rect width="1440" height="820" fill="#0d1821"/>
-  <g stroke="#e3ebf1" stroke-opacity="0.18" stroke-width="1.2">
-    <path d="M-40 520C220 420 410 590 710 470C1010 350 1190 460 1480 340"/>
-    <path d="M-40 420C240 310 430 490 740 360C1040 230 1220 350 1480 230"/>
-    <path d="M-40 620C210 530 400 690 690 570C990 450 1180 560 1480 450"/>
-    <path d="M440 -20C560 160 470 350 670 470C870 590 890 710 810 850"/>
-    <path d="M740 -20C840 140 760 320 940 440C1120 560 1140 690 1070 850"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" fill="none">
+  <rect width="640" height="560" fill="#0E1116"/>
+  <g stroke="#222833" stroke-width="1">
+    <line x1="80" y1="80" x2="560" y2="80"/>
+    <line x1="80" y1="280" x2="560" y2="280"/>
+    <line x1="80" y1="480" x2="560" y2="480"/>
+    <line x1="120" y1="60" x2="120" y2="500"/>
+    <line x1="320" y1="60" x2="320" y2="500"/>
+    <line x1="520" y1="60" x2="520" y2="500"/>
   </g>
-  <g stroke="#e3ebf1" stroke-opacity="0.28" stroke-width="1.8">
-    <path d="M-40 470C230 365 420 540 725 415C1025 290 1205 405 1480 285"/>
-    <path d="M580 -20C695 150 610 335 805 455C1000 575 1015 700 940 850"/>
+  <g stroke="#E6EDF3" stroke-width="1.25" stroke-linejoin="round" opacity="0.68">
+    <polygon points="320,126 446,198 446,362 320,434 194,362 194,198"/>
+    <polygon points="320,126 392,248 248,248"/>
+    <polygon points="320,434 392,312 248,312"/>
+    <polygon points="194,198 248,248 248,312 194,362"/>
+    <polygon points="446,198 392,248 392,312 446,362"/>
+    <line x1="248" y1="248" x2="392" y2="312"/>
+    <line x1="392" y1="248" x2="248" y2="312"/>
   </g>
-  <path d="M890 285C1020 215 1130 280 1255 215C1345 170 1410 190 1470 175" stroke="#7ba5ff" stroke-opacity="0.72" stroke-width="1.8"/>
-  <circle cx="1055" cy="242" r="4" fill="#7ba5ff" fill-opacity="0.8"/>
+  <ellipse cx="320" cy="280" rx="184" ry="62" transform="rotate(-18 320 280)" stroke="#E36243" stroke-width="1.25" stroke-dasharray="4 6"/>
+  <circle cx="320" cy="126" r="4" fill="#E36243"/>
+  <circle cx="446" cy="198" r="3" fill="#E6EDF3"/>
+  <circle cx="194" cy="362" r="3" fill="#E6EDF3"/>
+  <circle cx="392" cy="248" r="3.5" fill="#E36243"/>
+  <g fill="#7A8390" opacity="0.55">
+    <circle cx="152" cy="144" r="1.5"/>
+    <circle cx="486" cy="138" r="1.5"/>
+    <circle cx="144" cy="414" r="1.5"/>
+    <circle cx="496" cy="422" r="1.5"/>
+    <circle cx="272" cy="96" r="1.5"/>
+    <circle cx="368" cy="466" r="1.5"/>
+    <circle cx="542" cy="246" r="1.5"/>
+    <circle cx="98" cy="312" r="1.5"/>
+  </g>
 </svg>
