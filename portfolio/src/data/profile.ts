@@ -10,12 +10,10 @@ export const PROFILE = {
   githubUrl: 'https://github.com/Ansh-gupta-07',
   linkedinUrl: 'https://linkedin.com/in/ansh-gupta-406381294',
   liveUrl: 'https://the-ansh-experience.onrender.com/',
-  devsyncUrl: 'https://devsync-connect.pages.dev/',
-  heroEyebrow: 'B.Tech CSE (2023–2027) · Frontend & Full-Stack Developer',
-  heroLine1: 'Build useful things.',
-  heroLine2: 'Make them dependable.',
+  heroEyebrow: 'Ansh Gupta · Frontend & Full-Stack Developer',
+  heroHeadline: 'I design and build React web apps, REST APIs, and security-first systems.',
   heroSubline:
-    "I'm a frontend-leaning full-stack developer finishing a B.Tech in Computer Science at Uttaranchal University. I work in React, Python, and Django REST—building DevSync (150+ users), HOPE OS, and tradeAlgo.",
+    'B.Tech CSE (2023–2027) at Uttaranchal University, Dehradun. Focused on crisp React interfaces, Django/FastAPI backends, and clean system architecture.',
 };
 
 export const PROJECTS: ProjectItem[] = [

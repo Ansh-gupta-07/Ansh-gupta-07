@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
-  <rect width="800" height="500" fill="#0d1821"/>
-  <g stroke="#203546" stroke-width="1">
+  <rect width="800" height="500" fill="#14181F"/>
+  <!-- Architectural grid -->
+  <g stroke="#212834" stroke-width="1">
     <line x1="0" y1="100" x2="800" y2="100"/>
     <line x1="0" y1="250" x2="800" y2="250"/>
     <line x1="0" y1="400" x2="800" y2="400"/>
@@ -8,32 +9,32 @@
     <line x1="400" y1="0" x2="400" y2="500"/>
     <line x1="600" y1="0" x2="600" y2="500"/>
   </g>
-  <path d="M0 390C180 340 310 440 490 365C630 305 710 340 800 290" stroke="#e3ebf1" stroke-opacity="0.08" stroke-width="1.2"/>
-  <path d="M0 160C210 115 350 205 560 135C680 95 740 120 800 95" stroke="#e3ebf1" stroke-opacity="0.08" stroke-width="1.2"/>
-  <rect x="86" y="88" width="248" height="324" rx="4" fill="#13222e" stroke="#284156" stroke-width="1.2"/>
-  <line x1="86" y1="138" x2="334" y2="138" stroke="#284156" stroke-width="1"/>
-  <rect x="110" y="108" width="68" height="10" fill="#7ba5ff"/>
-  <rect x="110" y="164" width="200" height="52" rx="2" fill="#0d1821" stroke="#2c465c"/>
-  <rect x="126" y="180" width="96" height="8" fill="#e3ebf1"/>
-  <rect x="126" y="196" width="144" height="6" fill="#72899b"/>
-  <rect x="110" y="232" width="200" height="52" rx="2" fill="#0d1821" stroke="#2c465c"/>
-  <rect x="126" y="248" width="112" height="8" fill="#e3ebf1"/>
-  <rect x="126" y="264" width="128" height="6" fill="#72899b"/>
-  <rect x="110" y="300" width="200" height="52" rx="2" fill="#0d1821" stroke="#7ba5ff"/>
-  <rect x="126" y="316" width="88" height="8" fill="#7ba5ff"/>
-  <rect x="126" y="332" width="152" height="6" fill="#93a6b5"/>
-  <path d="M334 190H430V152H500" stroke="#47637a" stroke-width="1.5"/>
-  <path d="M334 258H460" stroke="#47637a" stroke-width="1.5"/>
-  <path d="M334 326H430V360H500" stroke="#7ba5ff" stroke-width="1.5"/>
-  <rect x="500" y="114" width="214" height="76" rx="4" fill="#13222e" stroke="#284156" stroke-width="1.2"/>
-  <text x="524" y="148" fill="#e3ebf1" font-family="monospace" font-size="14" font-weight="600">JWT / OAuth 2.0</text>
-  <text x="524" y="170" fill="#93a6b5" font-family="monospace" font-size="12">ERP Session Gateway</text>
-  <rect x="460" y="220" width="254" height="76" rx="4" fill="#13222e" stroke="#284156" stroke-width="1.2"/>
-  <text x="484" y="254" fill="#e3ebf1" font-family="monospace" font-size="14" font-weight="600">Django REST API</text>
-  <text x="484" y="276" fill="#93a6b5" font-family="monospace" font-size="12">Role Matching &amp; Teams</text>
-  <rect x="500" y="324" width="214" height="76" rx="4" fill="#13222e" stroke="#7ba5ff" stroke-width="1.2"/>
-  <text x="524" y="358" fill="#7ba5ff" font-family="monospace" font-size="15" font-weight="700">150+ Active Users</text>
-  <text x="524" y="380" fill="#b4c4d0" font-family="monospace" font-size="12">PostgreSQL + React</text>
-  <circle cx="334" cy="326" r="4" fill="#7ba5ff"/>
-  <circle cx="500" cy="360" r="4" fill="#7ba5ff"/>
+  <!-- Modular collaboration graph & API flow schematic -->
+  <rect x="86" y="88" width="248" height="324" rx="4" fill="#1A2029" stroke="#2D3645" stroke-width="1.2"/>
+  <line x1="86" y1="138" x2="334" y2="138" stroke="#2D3645" stroke-width="1"/>
+  <rect x="110" y="108" width="68" height="10" fill="#E36243"/>
+  <rect x="110" y="164" width="200" height="52" rx="2" fill="#14181F" stroke="#303A4A"/>
+  <rect x="126" y="180" width="96" height="8" fill="#F0F2F5"/>
+  <rect x="126" y="196" width="144" height="6" fill="#6F7A8A"/>
+  <rect x="110" y="232" width="200" height="52" rx="2" fill="#14181F" stroke="#303A4A"/>
+  <rect x="126" y="248" width="112" height="8" fill="#F0F2F5"/>
+  <rect x="126" y="264" width="128" height="6" fill="#6F7A8A"/>
+  <rect x="110" y="300" width="200" height="52" rx="2" fill="#14181F" stroke="#E36243"/>
+  <rect x="126" y="316" width="88" height="8" fill="#E36243"/>
+  <rect x="126" y="332" width="152" height="6" fill="#9EA7B3"/>
+  <!-- Auth & Matching Graph -->
+  <path d="M334 190H430V152H500" stroke="#4D5869" stroke-width="1.5"/>
+  <path d="M334 258H460" stroke="#4D5869" stroke-width="1.5"/>
+  <path d="M334 326H430V360H500" stroke="#E36243" stroke-width="1.5"/>
+  <rect x="500" y="114" width="214" height="76" rx="4" fill="#1A2029" stroke="#2D3645" stroke-width="1.2"/>
+  <text x="524" y="148" fill="#F0F2F5" font-family="monospace" font-size="14" font-weight="600">JWT / OAuth 2.0</text>
+  <text x="524" y="170" fill="#7A8390" font-family="monospace" font-size="12">ERP Session Gateway</text>
+  <rect x="460" y="220" width="254" height="76" rx="4" fill="#1A2029" stroke="#2D3645" stroke-width="1.2"/>
+  <text x="484" y="254" fill="#F0F2F5" font-family="monospace" font-size="14" font-weight="600">Django REST API</text>
+  <text x="484" y="276" fill="#7A8390" font-family="monospace" font-size="12">Role Matching &amp; Teams</text>
+  <rect x="500" y="324" width="214" height="76" rx="4" fill="#1A2029" stroke="#E36243" stroke-width="1.2"/>
+  <text x="524" y="358" fill="#E36243" font-family="monospace" font-size="15" font-weight="700">150+ Active Users</text>
+  <text x="524" y="380" fill="#9EA7B3" font-family="monospace" font-size="12">PostgreSQL + React</text>
+  <circle cx="334" cy="326" r="4" fill="#E36243"/>
+  <circle cx="500" cy="360" r="4" fill="#E36243"/>
 </svg>

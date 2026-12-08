@@ -10,8 +10,8 @@ def main() -> None:
 
     frame_dir = sys.argv[1]
     out_gif = sys.argv[2]
-    fps = int(sys.argv[3]) if len(sys.argv) > 3 else 10
-    target_width = int(sys.argv[4]) if len(sys.argv) > 4 else 680
+    fps = int(sys.argv[3]) if len(sys.argv) > 3 else 12
+    target_width = int(sys.argv[4]) if len(sys.argv) > 4 else 760
 
     frame_paths = sorted(glob.glob(os.path.join(frame_dir, "frame_*.png")))
     if not frame_paths:
@@ -35,10 +35,10 @@ def main() -> None:
         sheet.paste(resized[frame_idx], (0, idx * resized[0].height))
     # Paint explicit brand accent swatches in bottom strip (not included in output frames).
     y0 = resized[0].height * len(sample_indices)
-    sheet.paste(Image.new("RGB", (resized[0].width // 2, swatch_h), (31, 79, 216)), (0, y0))
-    sheet.paste(Image.new("RGB", (resized[0].width // 2, swatch_h), (123, 165, 255)), (resized[0].width // 2, y0))
+    sheet.paste(Image.new("RGB", (resized[0].width // 2, swatch_h), (194, 65, 12)), (0, y0))
+    sheet.paste(Image.new("RGB", (resized[0].width // 2, swatch_h), (227, 98, 67)), (resized[0].width // 2, y0))
 
-    shared_palette = sheet.quantize(colors=40, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
+    shared_palette = sheet.quantize(colors=128, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
 
     quantized = [
         frame.quantize(palette=shared_palette, dither=Image.Dither.NONE)
